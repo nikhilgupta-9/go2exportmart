@@ -1,0 +1,132 @@
+##################################################
+# OS & System Files
+##################################################
+.DS_Store
+Thumbs.db
+desktop.ini
+
+##################################################
+# IDE & Editor Files
+##################################################
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.log
+
+##################################################
+# Environment Files (VERY IMPORTANT)
+##################################################
+.env
+.env.*
+config.local.php
+application/config/database.php
+application/config/config.php
+.env.local
+.env.production
+
+##################################################
+# Dependency Directories
+##################################################
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Composer (if using PHP)
+vendor/
+
+##################################################
+# Build / Compiled Files
+##################################################
+dist/
+build/
+public/build/
+public/dist/
+*.map
+
+##################################################
+# Cache & Sessions
+##################################################
+cache/
+tmp/
+temp/
+logs/
+*.cache
+*.session
+
+##################################################
+# Uploads (Optional - if storing user uploads locally)
+##################################################
+uploads/
+storage/
+public/uploads/
+public/storage/
+
+##################################################
+# Database Files
+##################################################
+*.sql
+*.sqlite
+*.db
+
+##################################################
+# Testing
+##################################################
+coverage/
+phpunit.xml
+tests/_output/
+
+##################################################
+# Backup Files
+##################################################
+*.bak
+*.old
+*.backup
+*.swp
+
+##################################################
+# Payment Gateway Keys (Important for B2B)
+##################################################
+razorpay_key.txt
+payu_key.txt
+stripe_key.txt
+
+##################################################
+# API Keys & Private Files
+##################################################
+config/api_keys.php
+config/secret.php
+private/
+
+##################################################
+# Generated Invoice / PDF Files
+##################################################
+invoices/
+exports/
+reports/
+
+##################################################
+# Docker (If used)
+##################################################
+docker-compose.override.yml
+
+##################################################
+# Mac / Linux
+##################################################
+*.pid
+*.seed
+
+##################################################
+# Ignore Everything Inside These But Keep Folder
+##################################################
+logs/*
+!logs/.gitkeep
+
+uploads/*
+!uploads/.gitkeep
+
+storage/*
+!storage/.gitkeep

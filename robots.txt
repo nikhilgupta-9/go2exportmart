@@ -1,0 +1,3 @@
+User-agent: *
+Allow:
+Sitemap: https://www.go2exportmart.com/sitemap.xml
